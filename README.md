@@ -1,6 +1,6 @@
 # Tratamento de dados em modelos preditivos aplicados à qualidade do ar: um estudo comparativo
 
-Este é o repositório do Trabalho de Conclusão de Curso de Leni Rocha Bento (Sistemas de Informação – PUC Minas, campus Contagem), com orientação da Profa. Luciana Mara Freitas Diniz, no segundo semestre de 2026.
+Repositório do Trabalho de Conclusão de Curso de Leni Rocha (Sistemas de Informação – PUC Minas, campus Contagem), com orientação da Profa. Luciana Mara Freitas Diniz.
 
 O trabalho analisa como estratégias de tratamento de dados ausentes e de outliers, combinadas com Regressão Linear e Random Forest, afetam o desempenho de modelos de estimação da concentração de monóxido de carbono, `CO(GT)`. A implementação foi feita no **KNIME Analytics Platform 5.12** e a apresentação dos resultados no **Power BI**.
 
@@ -12,19 +12,16 @@ O trabalho analisa como estratégias de tratamento de dados ausentes e de outlie
 │   └── AirQuality.csv                          # dataset original
 ├── knime/
 │   ├── tcc_co_com_vazamento/
-│   │   ├── tcc_co_com_vazamento.knwf           # workflow com vazamento de dados
-│   │   └── wf_com_vazamento.png                # print do workflow
+│   │   └── wf_com_vazamento.png                # print do workflow com vazamento
 │   └── tcc_co_sem_vazamento/
-│       ├── tcc_co_sem_vazamento.knwf           # workflow sem vazamento de dados
-│       └── wf_sem_vazamento.png                # print do workflow
+│       └── wf_sem_vazamento.png                # print do workflow sem vazamento
 ├── powerbi/
 │   ├── dashboards_sem_vazamento_total.pbix     # dashboards da versão sem vazamento
 │   ├── dashboards_sem_vazamento_total.pdf
 │   ├── dashboards_com_vazamento_total.pbix     # dashboards da versão com vazamento
 │   ├── dashboards_com_vazamento_total.pdf
 │   ├── dashboards_comparativo_total.pbix       # comparação entre as duas versões
-│   ├── dashboards_comparativo_total.pdf
-│   └── dashbords_comparacao.pbix
+│   └── dashboards_comparativo_total.pdf
 ├── resultados/
 │   ├── resultados_tcc_sem_vazamento.csv           # semente 42 (T1–T9)
 │   ├── resultados_tcc_sem_vazamento_total.csv     # todas as execuções (12 tratamentos × 2 algoritmos × 10 sementes)
@@ -34,6 +31,8 @@ O trabalho analisa como estratégias de tratamento de dados ausentes e de outlie
 │   └── resultados_tcc_com_vazamento_sementes.csv
 └── README.md
 ```
+
+Os workflows do KNIME (`tcc_co_com_vazamento.knwf` e `tcc_co_sem_vazamento.knwf`) ultrapassam o limite de 100 MB do GitHub e estão disponíveis para download na página de [Releases](https://github.com/lenirocha/tcc_co/releases/tag/v1.0).
 
 Os arquivos `.pdf` da pasta `powerbi/` permitem ver os dashboards sem instalar o Power BI.
 
@@ -121,10 +120,11 @@ A extensão já traz um ambiente Python próprio, sem necessidade de instalar o 
 **4. Importar o workflow**
 
 - Na tela inicial do KNIME, localize o painel **Space explorer** à esquerda (área **Local space**).
-- Arraste o arquivo `.knwf` de `knime/tcc_co_sem_vazamento/` (ou de `knime/tcc_co_com_vazamento/`) para dentro do Local space.
+- Baixe os arquivos `.knwf` na página de [Releases](https://github.com/lenirocha/tcc_co/releases/tag/v1.0).
+- Arraste o arquivo `.knwf` para dentro do Local space.
 - Dê dois cliques no workflow importado para abri-lo.
 
-O print de cada workflow (`.png`) está na mesma pasta do `.knwf` e pode ser consultado sem o KNIME.
+O print de cada workflow (`.png`) está na pasta `knime/` e pode ser consultado sem o KNIME.
 
 **5. Entender a tela do workflow**
 

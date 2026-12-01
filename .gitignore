@@ -8,3 +8,4 @@
 # Power BI - arquivos temporários
 *.pbix.bak
 ~$*
+*.knwf
